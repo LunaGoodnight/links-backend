@@ -11,7 +11,7 @@ COPY . .
 RUN dotnet publish ./LinksService/LinksService.csproj -c Release -o /app/publish
 
 # Runtime stage
-FROM mcr.microsoft.com/dotnet/aspnet:9.0 AS runtime
+FROM mcr.microsoft.com/dotnet/aspnet:9.0-alpine AS runtime
 WORKDIR /app
 
 COPY --from=build /app/publish .
