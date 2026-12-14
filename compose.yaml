@@ -1,6 +1,6 @@
 services:
   api:
-    build: .
+    image: ghcr.io/lunagoodnight/links-backend:latest  # Pull the GitHub Actions-built image. Never build on the VPS.
     ports:
       - "127.0.0.1:5006:8080"
     environment:
